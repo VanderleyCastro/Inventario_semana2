@@ -52,4 +52,4 @@ F4 --> B
 
 %% SALIR
 G --> I[Fin]
->>>>>>> c0fc8f5 (Reemplazar README.txt por README.md con diagrama Mermaid):README.md
+
