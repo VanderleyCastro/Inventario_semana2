@@ -1,4 +1,3 @@
-```markdown
 ## Diagrama de flujo
 
 ```mermaid
