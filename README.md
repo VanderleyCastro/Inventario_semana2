@@ -1,4 +1,3 @@
-
 ```markdown
 ## Diagrama de flujo
 
@@ -52,4 +51,3 @@ F4 --> B
 
 %% SALIR
 G --> I[Fin]
-
