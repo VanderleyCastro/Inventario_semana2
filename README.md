@@ -17,7 +17,7 @@ El usuario puede agregar productos, visualizar el inventario y calcular estadís
 ## Uso
 Ejecuta el archivo con el siguiente comando:
 
-```bash
+bash
 python INVENTARIO2.py
 
 ## Diagrama de flujo
